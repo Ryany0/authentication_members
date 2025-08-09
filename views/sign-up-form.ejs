@@ -1,0 +1,28 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Sign Up</title>
+    </head>
+    <body>
+
+        <%- include("./errors") %>
+        <form action="/sign-up" method="post">
+            <label for="email">Email </label>
+            <input type="email" name="email" id="email" required placeholder="Email">
+
+            <label for="first-name">First Name</label>
+            <input type="text" name="first-name" id="first-name" required>
+
+            <label for="last-name">Last Name</label>
+            <input type="text" name="last-name" id="last-name" required>
+
+            <label for="password">Password </label>
+            <input type="password" name="password" id="password" required>
+
+            <label for="password-confirmation">Re-enter your password</label>
+            <input type="password" name="password-confirmation" id="password-confirmation" required>
+
+            <button type="submit">Sign up</button>
+        </form>
+    </body>
+</html>

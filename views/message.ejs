@@ -1,0 +1,17 @@
+<% messages.forEach(message => { %>
+    <div>
+        <% if (locals.currentUser.type === "Premium" || locals.currentUser.type === "Admin") { %>
+            <p><%= message["first_name"] %> <%= message["last_name"] %> <span> <small><%= message.time %></small></span></p>
+            
+        <% } %>
+         
+        <p><%= message.text %></p>
+
+        <% if (locals.currentUser.type === "Admin") { %>
+            <form action="/message/delete-message" method="post">
+                <input type="hidden" name="id" id="id" value="<%= message.id %>">
+                <button>Delete message</button>
+            </form>
+        <% } %>
+    </div>
+<% }) %>

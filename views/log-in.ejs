@@ -1,0 +1,15 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title><%= title %></title>
+    </head>
+    <body>
+        <%- include("./errors") %>
+        <form action="/log-in" method="post">
+            <input type="email" name="email" id="email" required placeholder="Email">
+            <input type="password" name="password" id="password" required placeholder="Password">
+            <button type="submit">Log In</button>
+        </form>
+        <a href="/sign-up"><button>Sign Up</button></a>
+    </body>
+</html>

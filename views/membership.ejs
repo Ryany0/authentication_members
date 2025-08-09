@@ -1,0 +1,14 @@
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title><%= title %></title>
+    </head>
+    <body>
+        <%- include("./errors") %>
+        <form action="/membership" method="post">
+            <label for="password">Enter the secret password to join.</label>
+            <input type="password" name="password" id="password" required>
+            <button type="submit">Join</button>
+        </form>
+    </body>
+</html>
